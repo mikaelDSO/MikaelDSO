@@ -39,8 +39,3 @@ Estudante de Tecnologia e Desenvolvedor focado em **Engenharia de Software, Auto
 * **Automação & Sistemas:** Desenvolvimento de ferramentas CLI, automação RPA e agentes de monitoramento com autenticação criptográfica.
 
 ---
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mikaelDSO&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mikaelDSO&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
-</div>
