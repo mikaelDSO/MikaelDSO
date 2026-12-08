@@ -33,8 +33,8 @@ Estudante de Tecnologia e Desenvolvedor focado em **Engenharia de Software, Auto
 
 ### 📌 Áreas de Foco
 
-* **Desenvolvimento Backend & APIs:** Criação de serviços RESTful em C# (.NET) e Python (FastAPI), com foco em cache, validação e integração com APIs externas.
-* **Engenharia & Qualidade de Dados:** Pipelines de ingestão, normalização, quarentena de anomalias e conciliação automatizada.
 * **Automação & Sistemas:** Desenvolvimento de ferramentas CLI, automação RPA e agentes de monitoramento com autenticação criptográfica.
+* **Engenharia & Qualidade de Dados:** Pipelines de ingestão, normalização, quarentena de anomalias e conciliação automatizada.
+* **Desenvolvimento Backend & APIs:** Criação de serviços RESTful em C# (.NET) e Python (FastAPI), com foco em cache, validação e integração com APIs externas.
 
 ---
